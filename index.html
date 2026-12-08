@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Marketing Edit | Become AI ready, visible and hired</title>
+<meta name="description" content="The career community for African women in marketing. Practical AI skills, proof of work that gets read, and access to the people who hire.">
+<meta property="og:title" content="The Marketing Edit">
+<meta property="og:description" content="Become AI ready, visible and hired. The career community for African women in marketing.">
+<meta property="og:image" content="https://images.pexels.com/photos/8872698/pexels-photo-8872698.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<meta property="og:url" content="https://themarketingedit.club/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141414;--paper:#F6F4EE;--lime:#D4F55B;--cobalt:#1F3BD6;--grey:#4A4A4A;--serif:Fraunces,Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:800;margin:0;letter-spacing:-.01em}
+.hl{background:var(--lime);padding:0 .15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,20,20,.15)}
+.btn-blue{background:var(--cobalt);color:#fff}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-line{border:2px solid currentColor;color:var(--ink)}
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(246,244,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(20,20,20,.06)}
+.nav{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1240px;margin:0 auto}
+.logo{font-family:var(--serif);font-weight:800;font-size:22px;text-decoration:none}
+.logo span{background:var(--lime);padding:0 6px;margin-left:2px}
+.nav nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center;font-size:15px;font-weight:500}
+.nav nav a{text-decoration:none}
+.nav nav a:not(.btn):hover{text-decoration:underline}
+.nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:640px){.nav nav a:not(.btn){display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center;padding:64px 24px 88px}
+.hero h1{font-size:clamp(46px,6.2vw,86px);line-height:1.02;margin:22px 0 24px}
+.hero p.lead{font-size:20px;line-height:1.55;max-width:560px;margin:0 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:14px;color:var(--grey);margin-top:16px}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:560px}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.collage .tall{grid-row:span 2}
+.badge{position:absolute;background:var(--ink);color:var(--paper);border-radius:16px;padding:14px 18px;font-size:14px;line-height:1.35;max-width:230px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.badge b{color:var(--lime);font-family:var(--serif);font-size:22px;display:block}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:40px}.collage{height:420px}}
+/* marquee */
+.marquee{background:var(--lime);border-block:2px solid var(--ink);overflow:hidden;white-space:nowrap}
+.marquee div{display:inline-block;padding:16px 0;font-family:var(--serif);font-weight:800;font-size:22px;animation:scroll 32s linear infinite}
+.marquee span{margin:0 28px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}}
+/* dark */
+.dark{background:var(--ink);color:var(--paper);padding:96px 0}
+.dark h2{font-size:clamp(34px,4.4vw,58px);line-height:1.08;max-width:860px}
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:52px}
+.pill{border:1px solid #3A3A3A;border-radius:22px;padding:32px;transition:border-color .2s}
+.pill:hover{border-color:var(--lime)}
+.pill .n{font-family:var(--serif);font-size:44px;font-weight:800;color:var(--lime)}
+.pill h3{font-family:Inter,Arial,sans-serif;font-size:24px;margin:10px 0}
+.pill p{margin:0;font-size:16px;line-height:1.6;color:#CFCBC0}
+/* faces */
+.faces{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.faces img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;filter:grayscale(.15)}
+@media(max-width:700px){.faces{grid-template-columns:repeat(2,1fr)}}
+/* tools */
+.tools{padding:100px 0}
+.tools h2{font-size:clamp(34px,4.4vw,56px);margin-top:12px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;margin-top:44px}
+.tool{border-radius:24px;padding:34px;display:flex;flex-direction:column;gap:14px;min-height:320px;text-decoration:none;transition:transform .18s ease}
+.tool:hover{transform:translateY(-4px)}
+.tool h3{font-size:31px;line-height:1.1}
+.tool p{margin:0;font-size:16px;line-height:1.6;flex-grow:1}
+.tool .go{font-weight:700}
+.t1{background:var(--lime)}
+.t2{background:#fff;border:2px solid var(--ink)}
+.t3{background:var(--cobalt);color:#fff}
+/* spotlight */
+.spot{background:#fff;padding:100px 0}
+.spotgrid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.spotgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px}
+.spot h2{font-size:clamp(32px,4vw,50px);line-height:1.1;margin:14px 0 20px}
+.spot p{font-size:18px;line-height:1.6;margin:0 0 28px;max-width:560px}
+@media(max-width:900px){.spotgrid{grid-template-columns:1fr}}
+/* join */
+.join{background:var(--paper);padding:100px 0}
+.joingrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.join h2{font-size:clamp(34px,4.4vw,56px);line-height:1.06;margin:14px 0 18px}
+.join p{font-size:18px;line-height:1.6;margin:0}
+.formbox{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:24px 26px;min-height:380px}
+@media(max-width:900px){.joingrid{grid-template-columns:1fr}}
+/* footer */
+footer{background:var(--cobalt);color:#fff;padding:80px 0 40px}
+.fcta{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-end}
+footer h2{font-size:clamp(40px,5.4vw,76px);line-height:1;max-width:780px}
+footer h2 em{font-style:normal;color:var(--lime)}
+.fbar{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;border-top:1px solid #5068E0;margin-top:56px;padding-top:26px;font-size:15px}
+.fbar a{color:#fff}
+.credit{font-size:12px;opacity:.75;margin-top:18px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="nav">
+<a class="logo" href="#top">The Marketing <span>Edit</span></a>
+<nav>
+<a href="#free">Free tools</a>
+<a href="#spotlight">Spotlights</a>
+<a href="#join">Join</a>
+<a class="btn btn-dark" href="https://tally.so/r/GezQoj">Take the audit</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<section class="wrap hero">
+<div>
+<div class="kicker">For African women in marketing</div>
+<h1>Become AI ready, <span class="hl">visible</span> and hired.</h1>
+<p class="lead">The Marketing Edit is the career community for African women in marketing. Practical AI skills, proof of work that gets read, and access to the people who hire.</p>
+<div class="ctas">
+<a class="btn btn-blue" href="https://tally.so/r/GezQoj">Take the free Career Clarity Audit</a>
+<a class="btn btn-line" href="https://www.instagram.com/themarketingedit.club/">Follow on Instagram</a>
+</div>
+<div class="small">Eight questions. Three minutes. Your next move in your inbox.</div>
+</div>
+<div style="position:relative">
+<div class="collage">
+<img class="tall" src="https://images.pexels.com/photos/8872698/pexels-photo-8872698.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Woman in a lilac suit working on a laptop in a bright office">
+<img src="https://images.pexels.com/photos/9304685/pexels-photo-9304685.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Confident woman in a beige blazer">
+<img src="https://images.pexels.com/photos/7490850/pexels-photo-7490850.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Two women laughing together over a laptop">
+</div>
+<div class="badge" style="left:-18px;bottom:28px"><b>3 minutes</b>to find the one move that will change your career most</div>
+</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span>AI ready</span>✦<span>Visible</span>✦<span>Hired</span>✦<span>Proof over promises</span>✦<span>Access, not rescue</span>✦<span>AI ready</span>✦<span>Visible</span>✦<span>Hired</span>✦<span>Proof over promises</span>✦<span>Access, not rescue</span>✦</div></div>
+
+<section class="dark">
+<div class="wrap">
+<h2>Talent is everywhere. Access isn't. <span style="color:var(--lime)">We work on the access.</span></h2>
+<div class="cards3">
+<div class="pill"><div class="n">01</div><h3>AI ready</h3><p>Learn the AI workflows marketing teams now expect, and use them on real briefs, not quizzes.</p></div>
+<div class="pill"><div class="n">02</div><h3>Visible</h3><p>Turn the work you already do into case studies and posts that show hiring managers what you can deliver.</p></div>
+<div class="pill"><div class="n">03</div><h3>Hired</h3><p>Get in front of the people and rooms where roles, promotions and clients are decided.</p></div>
+</div>
+<div class="faces">
+<img src="https://images.pexels.com/photos/37118089/pexels-photo-37118089.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Woman in a grey blazer smiling outdoors" loading="lazy">
+<img src="https://images.pexels.com/photos/9034866/pexels-photo-9034866.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Woman presenting a chart on a whiteboard" loading="lazy">
+<img src="https://images.pexels.com/photos/5945242/pexels-photo-5945242.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Woman with braids and glasses, portrait" loading="lazy">
+<img src="https://images.pexels.com/photos/8769400/pexels-photo-8769400.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Smiling woman on a phone call in the city" loading="lazy">
+</div>
+</div>
+</section>
+
+<section id="free" class="tools">
+<div class="wrap">
+<div class="kicker">Free, starting today</div>
+<h2>Three ways to start</h2>
+<div class="tgrid">
+<a class="tool t1" href="https://tally.so/r/GezQoj"><div class="kicker">3 minutes</div><h3>Career Clarity Audit</h3><p>Eight questions that show where your marketing career stands and the one move that will change it most.</p><span class="go">Take the audit →</span></a>
+<a class="tool t2" href="https://drive.google.com/file/d/1NMtibQZwUNWIOxYi26zBRsGf-j8v9isG/view"><div class="kicker">One page checklist</div><h3>Certificate to case study</h3><p>Turn one course certificate into proof a hiring manager will actually read, in four weeks.</p><span class="go">Get the checklist →</span></a>
+<a class="tool t3" href="https://docs.google.com/forms/d/1nUPKMmk_EmZ_4JLkOooJNA_zegjlZ2DM3-TsYar2d34/viewform"><div class="kicker">2 minutes, anonymous</div><h3>Women in Marketing Survey</h3><p>Tell us what is in your way. Your answers shape the first State of African Women in Marketing report.</p><span class="go">Add your voice →</span></a>
+</div>
+</div>
+</section>
+
+<section id="spotlight" class="spot">
+<div class="wrap spotgrid">
+<img src="https://images.pexels.com/photos/1181360/pexels-photo-1181360.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Group of women working together at an office table with laptops" loading="lazy">
+<div>
+<div class="kicker">January spotlights</div>
+<h2>African women are running campaigns, teams and whole functions. <span class="hl">We're putting them in the spotlight.</span></h2>
+<p>Know a woman whose work deserves to be seen? Nominate her, or yourself. Send us her name, her country and one thing she built.</p>
+<div class="ctas">
+<a class="btn btn-dark" href="https://www.instagram.com/themarketingedit.club/">Nominate on Instagram</a>
+<a class="btn btn-line" href="mailto:hello@themarketingedit.club?subject=Spotlight%20nomination">Nominate by email</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="join" class="join">
+<div class="wrap joingrid">
+<div>
+<div class="kicker">The list</div>
+<h2>Get the edit in your <span class="hl">inbox</span>.</h2>
+<p>Free tools, AI workflows and real opportunities for African women in marketing. No fluff, no spam, unsubscribe any time.</p>
+</div>
+<div class="formbox">
+<iframe data-tally-src="https://tally.so/embed/EqX6L2?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="340" frameborder="0" marginheight="0" marginwidth="0" title="Join The Marketing Edit"></iframe>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="fcta">
+<h2>Start with <em>three minutes.</em></h2>
+<a class="btn btn-lime" href="https://tally.so/r/GezQoj">Take the free audit</a>
+</div>
+<div class="fbar">
+<div style="font-family:var(--serif);font-weight:800;font-size:20px">The Marketing Edit</div>
+<div style="display:flex;flex-wrap:wrap;gap:22px">
+<a href="mailto:hello@themarketingedit.club">hello@themarketingedit.club</a>
+<a href="https://www.instagram.com/themarketingedit.club/">@themarketingedit.club</a>
+</div>
+</div>
+<div class="credit">Photos: Pexels. © 2026 The Marketing Edit.</div>
+</div>
+</footer>
+
+<script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s)}</script>
+</body>
+</html>
