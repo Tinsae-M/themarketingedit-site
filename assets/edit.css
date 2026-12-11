@@ -231,3 +231,5 @@ footer .fine{border-top:1px solid #333;margin-top:48px;padding-top:20px;font-siz
 .lockline{display:inline-flex;gap:10px;align-items:center;background:var(--ink);color:var(--lime);padding:10px 16px;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}@media(max-width:900px){.split{grid-template-columns:1fr}}
 .display .hl,.display .box{padding:0 .12em}
+.display .hl{background:linear-gradient(transparent 14%,var(--lime) 14%,var(--lime) 90%,transparent 90%)}
+.display .box{background:linear-gradient(transparent 14%,var(--cobalt) 14%,var(--cobalt) 90%,transparent 90%)}
