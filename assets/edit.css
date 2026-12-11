@@ -10,7 +10,7 @@ a{color:inherit}
 img{display:block;max-width:100%}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
 .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
-.display{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:1.04;margin:0}
+.display{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:1.12;margin:0}
 .serif{font-family:var(--serif)}
 .hl{background:var(--lime);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .box{background:var(--cobalt);color:#fff;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
@@ -230,4 +230,4 @@ footer .fine{border-top:1px solid #333;margin-top:48px;padding-top:20px;font-siz
 .sec{padding:72px 0}
 .lockline{display:inline-flex;gap:10px;align-items:center;background:var(--ink);color:var(--lime);padding:10px 16px;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}@media(max-width:900px){.split{grid-template-columns:1fr}}
-.display .hl,.display .box{padding:.02em .12em 0}
+.display .hl,.display .box{padding:0 .12em}
