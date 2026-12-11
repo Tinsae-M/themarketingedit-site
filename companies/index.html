@@ -11,7 +11,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#141414;--paper:#F6F4EE;--lime:#D4F55B;--cobalt:#1F3BD6;--grey:#4A4A4A;--serif:Fraunces,Georgia,serif}
 *{box-sizing:border-box}
@@ -40,10 +40,20 @@ h2{font-size:clamp(26px,3vw,36px);margin:48px 0 18px}
 .btn{display:inline-block;background:var(--lime);color:var(--ink);font-weight:800;padding:16px 26px;border-radius:999px;text-decoration:none;font-size:17px}
 .src{font-size:13px;color:var(--grey);line-height:1.6;margin:0 0 60px}
 @media(max-width:800px){.join{grid-template-columns:1fr}}
+.tn{background:#F6F2E9;border-top:6px solid #121212;border-bottom:2px solid #121212;position:sticky;top:0;z-index:20}
+.tn .in{max-width:1280px;margin:0 auto;padding:0 24px;min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.tn .lg{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:20px;text-decoration:none;color:#121212;white-space:nowrap}
+.tn .lg span{background:#D4F55B;padding:0 5px}
+.tn ul{list-style:none;display:flex;gap:24px;margin:0;padding:0;font:700 14px Inter,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.tn ul a{text-decoration:none;color:#121212;padding:6px 0;border-bottom:3px solid transparent}
+.tn ul a:hover,.tn ul a.on{border-color:#1F3BD6}
+.tn .gb{background:#121212;color:#F6F2E9;border-radius:999px;padding:11px 18px;font:700 13px Inter,Arial,sans-serif;text-decoration:none;white-space:nowrap}
+.tnband{height:10px;background:url(../assets/img/pattern-kente.jpg) center/420px auto repeat}
+@media(max-width:760px){.tn .in{flex-wrap:wrap;padding-top:8px;padding-bottom:8px}.tn ul{order:3;width:100%;justify-content:space-between;gap:10px;font-size:12px}}
 </style>
 </head>
 <body>
-<div class="top"><a class="logo" href="/">The Marketing <span>Edit</span></a><a href="/jobs/">Remote jobs list</a></div>
+<nav class="tn" aria-label="Sections"><div class="in"><a class="lg" href="../">The Marketing <span>Edit</span></a><ul><li><a href="../news/">News</a></li><li><a href="../cover-stories/">Cover Stories</a></li><li><a href="../jobs/" class="on">Careers</a></li><li><a href="../#toolkit">Toolkit</a></li><li><a href="../about/">About</a></li></ul><a class="gb" href="../#the-edit">Get The Edit</a></div></nav><div class="tnband"></div>
 <main class="wrap">
   <div class="kicker">Free resource</div>
   <h1>Companies that hire <span class="hl">remote marketers</span> from Africa.</h1>
